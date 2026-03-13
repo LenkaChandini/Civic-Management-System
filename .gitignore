@@ -1,0 +1,10 @@
+.vscode/
+backend/.idea/
+backend/target/
+backend/uploads/
+frontend/node_modules/
+frontend/dist/
+*.iml
+.env
+.env.*
+!.env.example
